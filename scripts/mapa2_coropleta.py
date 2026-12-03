@@ -46,7 +46,13 @@ conteo = df.groupby(df["REGIÓN"].map(clave)).size().rename("compromisos")
 
 # --- Unión con los límites -----------------------------------------------------
 deptos = gpd.read_file(GADM1)[["NAME_1", "geometry"]]
+# GADM parte el departamento de Lima en dos polígonos: "Lima" (Lima región) y
+# "LimaProvince" (Lima Metropolitana). En el CSV ambos son "LIMA", así que se
+# fusionan en un solo departamento antes de unir: 26 polígonos -> 25.
+deptos["NAME_1"] = deptos["NAME_1"].replace({"LimaProvince": "Lima"})
+deptos = deptos.dissolve(by="NAME_1", as_index=False)
 deptos["clave"] = deptos["NAME_1"].map(clave)
+assert deptos["clave"].is_unique, "Hay departamentos repetidos en GADM tras la fusión"
 deptos = deptos.merge(conteo, left_on="clave", right_index=True, how="left")
 
 sin_unir = set(conteo.index) - set(deptos["clave"])
