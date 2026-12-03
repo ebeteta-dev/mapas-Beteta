@@ -83,3 +83,13 @@ python -m venv .venv
 ```
 
 `mapa3_raster.py` debe correr antes que `tablero.py`, porque crea los rasters recortados de Apurímac y `indicadores.csv`, que el tablero usa.
+
+### Ver los mapas interactivos
+
+Ábrelos en línea ([tablero](https://ebeteta-dev.github.io/mapas-Beteta/), [mapa 1](https://ebeteta-dev.github.io/mapas-Beteta/mapas/mapa1_puntos.html)) o desde un servidor local, **no con doble clic**. OpenStreetMap puede bloquear sus mosaicos (error 403 «Access blocked») a las páginas que no envían la cabecera *Referer*, y un archivo abierto desde la computadora (`file://`) nunca la envía: el mapa de fondo sale lleno de avisos de bloqueo. Pasó al guardar el mapa 1 como PDF desde el archivo local. Los dos HTML muestran un aviso con el enlace en línea cuando se abren así. Para verlos en local:
+
+```powershell
+.\.venv\Scripts\python.exe -m http.server 8000
+```
+
+y luego abre http://localhost:8000 en el navegador.

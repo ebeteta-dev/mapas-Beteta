@@ -95,10 +95,45 @@ leyenda = "".join(
     for t, c in COLORES.items()
 )
 mapa.get_root().html.add_child(folium.Element(
-    '<div style="position:fixed;bottom:24px;left:24px;z-index:9999;background:white;'
+    '<div class="leyenda" style="position:fixed;bottom:24px;left:24px;z-index:9999;background:white;'
     'padding:8px 10px;border:1px solid #999;border-radius:4px;font:13px sans-serif">'
     f"<b>Tipo de compromiso</b>{leyenda}</div>"
 ))
+
+# Al imprimir o guardar como PDF, los navegadores omiten los colores de fondo y
+# la leyenda se queda sin sus círculos de color. Esto los obliga a imprimirse.
+mapa.get_root().header.add_child(folium.Element(
+    "<style>.leyenda, .leyenda *, .marker-cluster, .marker-cluster div "
+    "{ -webkit-print-color-adjust: exact; print-color-adjust: exact; }"
+    # Para imprimir: una sola hoja A4 horizontal.
+    "@page { size: A4 landscape; margin: 8mm; }</style>"
+))
+# Leaflet solo pide los mosaicos que caben en la ventana. Al imprimir, la hoja
+# tiene otro tamaño y el resto del mapa queda gris: se le avisa a Leaflet que
+# recalcule su tamaño antes de imprimir.
+nombre_mapa = mapa.get_name()
+mapa.get_root().script.add_child(folium.Element(
+    f"window.addEventListener('beforeprint', function () {{ {nombre_mapa}.invalidateSize(); }});"
+))
+
+# OpenStreetMap puede bloquear sus mosaicos (error 403 "Access blocked") cuando
+# la página no envía la cabecera Referer, y una página abierta como archivo local
+# (file://) nunca la envía. En ese caso se avisa y se ofrece la versión en línea.
+URL_EN_LINEA = "https://ebeteta-dev.github.io/mapas-Beteta/mapas/mapa1_puntos.html"
+mapa.get_root().html.add_child(folium.Element(f"""
+<script>
+if (location.protocol === "file:") {{
+  var aviso = document.createElement("div");
+  aviso.style.cssText = "position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:10000;"
+    + "max-width:min(560px,calc(100% - 100px));background:#fff4d6;border:1px solid #d9a400;"
+    + "border-radius:6px;padding:10px 14px;font:13px/1.4 sans-serif;color:#222;"
+    + "box-shadow:0 2px 6px rgba(0,0,0,.2)";
+  aviso.innerHTML = "<b>¿El fondo sale lleno de avisos «Access blocked»?</b> "
+    + "OpenStreetMap puede bloquearlo cuando el archivo se abre desde tu computadora. Ábrelo en línea: "
+    + '<a href="{URL_EN_LINEA}">{URL_EN_LINEA}</a>';
+  document.body.appendChild(aviso);
+}}
+</script>"""))
 
 SALIDA.parent.mkdir(exist_ok=True)
 mapa.save(SALIDA)

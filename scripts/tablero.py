@@ -69,6 +69,7 @@ def leyenda(titulo: str, items: list[tuple[str, str]]) -> folium.Element:
     return folium.Element(
         '<div style="position:fixed;bottom:48px;left:12px;z-index:9999;background:rgba(255,255,255,.92);'
         'padding:8px 10px;border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,.25);'
+        '-webkit-print-color-adjust:exact;print-color-adjust:exact;'
         f'font:12px system-ui,sans-serif;color:#222"><b>{html.escape(titulo)}</b>{filas}</div>'
     )
 
@@ -264,12 +265,22 @@ pagina = f"""<!doctype html>
   footer {{ color:var(--suave); font-size:13px; border-top:1px solid var(--borde); padding-top:16px; }}
   footer ul {{ padding-left:18px; margin:8px 0; }}
   a {{ color:var(--acento); }}
+  .aviso {{ display:none; background:#fff4d6; color:#222; border:1px solid #d9a400; border-radius:8px; padding:12px 14px; margin-bottom:20px; }}
+  .aviso a {{ color:#1b64be; }}
+  * {{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }}
 </style>
 </head>
 <body>
 <main>
   <h1>Compromisos de diálogo y población</h1>
   <p class="sub">Perú, compromisos abiertos a junio de 2026, y población de {REGION} 2000–2020.</p>
+  <div class="aviso" id="aviso-local"><b>¿Los mapas de fondo salen llenos de avisos «Access blocked»?</b>
+    OpenStreetMap puede bloquearlos cuando el archivo se abre desde tu computadora. Ábrelo en línea:
+    <a href="https://ebeteta-dev.github.io/mapas-Beteta/">https://ebeteta-dev.github.io/mapas-Beteta/</a></div>
+  <script>
+    // OpenStreetMap puede exigir la cabecera Referer, que una página file:// nunca envía.
+    if (location.protocol === "file:") document.getElementById("aviso-local").style.display = "block";
+  </script>
   <div class="cifras">{tarjetas}</div>
   {"".join(secciones)}
   <footer>
