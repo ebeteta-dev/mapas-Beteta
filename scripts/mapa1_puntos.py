@@ -65,7 +65,9 @@ if not coincide.all():
     print(cruce.loc[~coincide, ["ID", "REGIÓN", "NAME_1", "LONGITUD", "LATITUD"]].to_string())
 
 # --- Mapa ---------------------------------------------------------------------
-mapa = folium.Map(location=[-9.2, -75.0], zoom_start=5, tiles="OpenStreetMap")
+# fade_animation=False: sin la animación de aparición de los mosaicos, que al
+# imprimir o guardar como PDF los dejaba a medio aparecer (pálidos).
+mapa = folium.Map(location=[-9.2, -75.0], zoom_start=5, tiles="OpenStreetMap", fade_animation=False)
 # Muchos compromisos comparten la misma coordenada (la del distrito), así que
 # se agrupan: al hacer clic en un grupo los puntos se abren en abanico y cada
 # uno muestra su popup.
