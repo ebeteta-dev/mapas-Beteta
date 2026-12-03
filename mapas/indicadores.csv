@@ -1,0 +1,81 @@
+﻿gid_3,provincia,distrito,area_km2,pob_2000,pob_2020,cambio_pct,densidad_2000,densidad_2020,celdas_1km
+PER.3.1.1_1,Abancay,Abancay,287.6,49633,50411,1.6,172.5,175.3,342
+PER.3.1.2_1,Abancay,Chacoche,176.6,1314,1043,-20.6,7.4,5.9,215
+PER.3.1.3_1,Abancay,Circa,634.5,2756,2207,-19.9,4.3,3.5,760
+PER.3.1.4_1,Abancay,Curahuasi,865.4,16344,16910,3.5,18.9,19.5,1040
+PER.3.1.5_1,Abancay,Huanipaca,427.7,4690,4220,-10.0,11.0,9.9,512
+PER.3.1.6_1,Abancay,Lambrama,524.3,5121,5268,2.9,9.8,10.0,640
+PER.3.1.7_1,Abancay,Pichirhua,373.3,4676,3507,-25.0,12.5,9.4,448
+PER.3.1.8_1,Abancay,San Pedro de Cachora,117.3,3342,3360,0.5,28.5,28.6,137
+PER.3.1.9_1,Abancay,Tamburco,54.1,7465,11284,51.1,138.0,208.5,67
+PER.3.2.1_1,Andahuaylas,Andahuaylas,376.0,31754,53380,68.1,84.5,142.0,456
+PER.3.2.2_1,Andahuaylas,Andarapa,211.7,6900,5548,-19.6,32.6,26.2,255
+PER.3.2.3_1,Andahuaylas,Chiara,147.5,1463,1187,-18.8,9.9,8.0,177
+PER.3.2.4_1,Andahuaylas,Huancarama,156.6,7021,6668,-5.0,44.8,42.6,186
+PER.3.2.5_1,Andahuaylas,Huancaray,111.9,4336,4184,-3.5,38.8,37.4,131
+PER.3.2.6_1,Andahuaylas,Huayana,95.2,964,940,-2.5,10.1,9.9,113
+PER.3.2.7_1,Andahuaylas,Kaquiabamba,113.1,2484,2250,-9.4,22.0,19.9,134
+PER.3.2.8_1,Andahuaylas,Kishuara,310.1,7615,8996,18.1,24.6,29.0,373
+PER.3.2.9_1,Andahuaylas,Pacobamba,258.7,5648,4178,-26.0,21.8,16.1,312
+PER.3.2.10_1,Andahuaylas,Pacucha,175.6,10033,9446,-5.8,57.1,53.8,212
+PER.3.2.11_1,Andahuaylas,Pampachiri,588.1,2386,2644,10.8,4.1,4.5,710
+PER.3.2.12_1,Andahuaylas,Pomacocha,123.5,964,998,3.5,7.8,8.1,150
+PER.3.2.13_1,Andahuaylas,San Antonio de Cachi,179.1,3376,2872,-14.9,18.9,16.0,215
+PER.3.2.14_1,Andahuaylas,San Jeronimo,244.1,16010,28958,80.9,65.6,118.6,290
+PER.3.2.15_1,Andahuaylas,San Miguel de Chaccrampa,84.7,1757,1911,8.8,20.8,22.6,102
+PER.3.2.16_1,Andahuaylas,Santa Maria de Chicmo,156.8,9668,8957,-7.4,61.6,57.1,188
+PER.3.2.17_1,Andahuaylas,Talavera,109.5,16152,17470,8.2,147.5,159.5,134
+PER.3.2.18_1,Andahuaylas,Tumay Huaraca,453.2,2182,2339,7.2,4.8,5.2,550
+PER.3.2.19_1,Andahuaylas,Turpo,122.6,4147,3679,-11.3,33.8,30.0,146
+PER.3.3.1_1,Antabamba,Antabamba,603.0,3413,2709,-20.6,5.7,4.5,733
+PER.3.3.2_1,Antabamba,El Oro,66.7,544,492,-9.5,8.1,7.4,81
+PER.3.3.3_1,Antabamba,Huaquirca,351.5,1534,1469,-4.2,4.4,4.2,425
+PER.3.3.4_1,Antabamba,Juan Espinoza Medrano,623.0,2031,1816,-10.6,3.3,2.9,744
+PER.3.3.5_1,Antabamba,Oropesa,1171.1,2300,3181,38.3,2.0,2.7,1412
+PER.3.3.6_1,Antabamba,Pachaconas,229.4,1172,1187,1.3,5.1,5.2,273
+PER.3.3.7_1,Antabamba,Sabaino,175.9,1410,1546,9.6,8.0,8.8,217
+PER.3.4.1_1,Aymaraes,Capaya,83.5,595,1004,68.9,7.1,12.0,99
+PER.3.4.2_1,Aymaraes,Caraybamba,236.7,1226,1374,12.1,5.2,5.8,284
+PER.3.4.3_1,Aymaraes,Chalhuanca,329.3,4487,4645,3.5,13.6,14.1,399
+PER.3.4.4_1,Aymaraes,Chapimarca,204.0,2453,1831,-25.4,12.0,9.0,245
+PER.3.4.5_1,Aymaraes,Colcabamba,90.9,731,910,24.6,8.0,10.0,105
+PER.3.4.6_1,Aymaraes,Cotaruse,1736.7,3451,5645,63.6,2.0,3.3,2099
+PER.3.4.7_1,Aymaraes,Huayllo,72.5,631,694,10.0,8.7,9.6,89
+PER.3.4.8_1,Aymaraes,Justo Apu Sahuaraura,101.3,942,1309,39.1,9.3,12.9,123
+PER.3.4.9_1,Aymaraes,Lucre,103.5,2100,1905,-9.3,20.3,18.4,123
+PER.3.4.10_1,Aymaraes,Pocohuanca,88.0,1229,1030,-16.2,14.0,11.7,107
+PER.3.4.11_1,Aymaraes,San Juan de Chacña,95.9,1077,756,-29.8,11.2,7.9,115
+PER.3.4.12_1,Aymaraes,Sañayca,364.5,1314,1365,3.8,3.6,3.7,440
+PER.3.4.13_1,Aymaraes,Soraya,45.0,750,720,-3.9,16.7,16.0,52
+PER.3.4.14_1,Aymaraes,Tapairihua,159.9,2122,1978,-6.8,13.3,12.4,191
+PER.3.4.15_1,Aymaraes,Tintay,143.1,3102,2886,-6.9,21.7,20.2,174
+PER.3.4.16_1,Aymaraes,Toraya,168.2,1581,1894,19.8,9.4,11.3,204
+PER.3.4.17_1,Aymaraes,Yanaca,103.4,1289,1082,-16.0,12.5,10.5,127
+PER.3.5.1_1,Chincheros,Anco-Huallo,117.6,10586,11105,4.9,90.0,94.4,141
+PER.3.5.2_1,Chincheros,Chincheros,135.2,5508,6618,20.2,40.7,48.9,164
+PER.3.5.3_1,Chincheros,Cocharcas,108.5,2151,2764,28.5,19.8,25.5,130
+PER.3.5.4_1,Chincheros,Huaccana,479.6,9124,9797,7.4,19.0,20.4,578
+PER.3.5.5_1,Chincheros,Ocobamba,230.3,8009,7878,-1.6,34.8,34.2,279
+PER.3.5.6_1,Chincheros,Ongoy,230.3,7504,8362,11.4,32.6,36.3,277
+PER.3.5.7_1,Chincheros,Ranracancha,73.5,4363,4623,6.0,59.3,62.9,85
+PER.3.5.8_1,Chincheros,Uranmarca,147.3,2865,3506,22.4,19.4,23.8,178
+PER.3.6.1_1,Cotabambas,Challhuahuacho,454.5,6884,8613,25.1,15.1,19.0,555
+PER.3.6.2_1,Cotabambas,Cotabambas,326.2,4413,3674,-16.8,13.5,11.3,391
+PER.3.6.3_1,Cotabambas,Coyllurqui,419.0,7159,7986,11.5,17.1,19.1,503
+PER.3.6.4_1,Cotabambas,Haquira,483.6,10076,11014,9.3,20.8,22.8,584
+PER.3.6.5_1,Cotabambas,Mara,222.8,5608,6819,21.6,25.2,30.6,266
+PER.3.6.6_1,Cotabambas,Tambobamba,715.0,9600,11717,22.1,13.4,16.4,864
+PER.3.7.1_1,Grau,Chuquibambilla,426.0,5918,4676,-21.0,13.9,11.0,512
+PER.3.7.2_1,Grau,Curasco,134.9,1343,1716,27.8,10.0,12.7,162
+PER.3.7.3_1,Grau,Curpahuasi,311.2,2564,2129,-17.0,8.2,6.8,371
+PER.3.7.4_1,Grau,Gamarra,350.3,4260,3451,-19.0,12.2,9.9,420
+PER.3.7.5_1,Grau,Huayllati,124.1,2148,1421,-33.9,17.3,11.5,152
+PER.3.7.6_1,Grau,Mamara,62.4,929,856,-7.8,14.9,13.7,74
+PER.3.7.7_1,Grau,Micaela Bastidas,104.9,1325,1751,32.1,12.6,16.7,130
+PER.3.7.8_1,Grau,Pataypampa,146.4,1002,1010,0.9,6.8,6.9,174
+PER.3.7.9_1,Grau,Progreso,241.5,2467,3174,28.7,10.2,13.1,290
+PER.3.7.10_1,Grau,San Antonio,25.1,391,319,-18.4,15.6,12.7,31
+PER.3.7.11_1,Grau,Santa Rosa,31.1,756,621,-17.8,24.3,20.0,38
+PER.3.7.12_1,Grau,Turpay,50.8,856,683,-20.3,16.8,13.4,61
+PER.3.7.13_1,Grau,Vilcabamba,6.8,891,1056,18.6,131.3,155.7,7
+PER.3.7.14_1,Grau,Virundo,113.2,838,1304,55.7,7.4,11.5,137
